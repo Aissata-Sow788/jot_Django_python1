@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Liste des pays{% endblock %}
+
+{% block content %}
+<h2>Liste des pays</h2>
+<ul>
+    {% for site in sites %}
+        <li>{{ site }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
